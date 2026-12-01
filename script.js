@@ -1,5 +1,5 @@
 /**
- * FATHIMATH THAMEEMA & MOHAMMED NAJEEB — WEDDING INVITATION
+ * FATHIMATH THAMEEMA WAFIYYA & MOHAMMED NAJEEB — WEDDING INVITATION
  * Interactive Motion & Experience Engine
  */
 
@@ -10,9 +10,9 @@
   // CONFIGURATION & STATE
   // ==========================================================================
   const config = window.weddingConfig || {
-    brideName: "Fathimath Thameema",
+    brideName: "Fathimath Thameema Wafiyya",
     groomName: "Mohammed Najeeb",
-    displayName: "Fathimath Thameema & Mohammed Najeeb",
+    displayName: "Fathimath Thameema Wafiyya & Mohammed Najeeb",
     wedding: {
       date: "2026-12-23",
       time: "16:15",
@@ -40,7 +40,7 @@
     },
     contact: { whatsappNumber: "", rsvpDeadline: "" },
     audio: { backgroundMusic: "assets/audio/wedding-music.mp3", volume: 0.55 },
-    invitationMessage: "With hearts full of gratitude to Allah, Mr. Zainudeen Kolikkadavu & Mrs. Ayshat Thahira of Kolikkadavu House, Panalam, Kasaragod cordially invite you to the auspicious occasion of the wedding ceremony of our daughter Fathimath Thameema with Mohammed Najeeb.",
+    invitationMessage: "With hearts full of gratitude to Allah, Mr. Zainudeen Kolikkadavu & Mrs. Ayshat Thahira of Kolikkadavu House, Panalam, Kasaragod cordially invite you to the auspicious occasion of the wedding ceremony of our daughter Fathimath Thameema Wafiyya with Mohammed Najeeb.",
     closingMessage: "We delightedly seek your esteemed presence to grace the occasion."
   };
 
@@ -759,7 +759,7 @@
   }
 
   function handleRSVPSubmit(decision) {
-    const groomAndBride = config.displayName || "Fathimath Thameema & Mohammed Najeeb";
+    const groomAndBride = config.displayName || "Fathimath Thameema Wafiyya & Mohammed Najeeb";
     const waNumber = (config.contact && config.contact.whatsappNumber) ? config.contact.whatsappNumber.replace(/\D/g, '') : '';
     let messageText = "";
 

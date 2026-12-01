@@ -1,5 +1,5 @@
 /* ============================================================
-   FATHIMATH THAMEEMA & MOHAMMED NAJEEB -- WEDDING INVITATION
+   FATHIMATH THAMEEMA WAFIYYA & MOHAMMED NAJEEB -- WEDDING INVITATION
    Royal Burgundy · Champagne Gold · Warm Ivory
    Islamic geometry · Cormorant Garamond · Amiri
    ============================================================ */
@@ -558,9 +558,9 @@ button {
   align-items: center;
   gap: clamp(2px, .5dvh, 5px);
   font-family: var(--f-display);
-  font-size: clamp(15px, 3.8vw, 22px);
+  font-size: clamp(13px, 3.4vw, 21px);
   font-weight: 400;
-  letter-spacing: .14em;
+  letter-spacing: .12em;
   line-height: 1.25;
   color: var(--ivory);
   margin: 0;
@@ -570,7 +570,7 @@ button {
 .env-scene .env-name {
   display: block;
   white-space: nowrap;
-  padding-left: .14em;
+  padding-left: .12em;
 }
 
 .env-scene .n i {

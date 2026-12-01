@@ -1,14 +1,14 @@
 /**
- * FATHIMATH THAMEEMA & MOHAMMED NAJEEB -- WEDDING INVITATION
+ * FATHIMATH THAMEEMA WAFIYYA & MOHAMMED NAJEEB -- WEDDING INVITATION
  * CENTRAL CONFIGURATION FILE
  */
 
 const weddingConfig = {
 
   /* ---- COUPLE ------------------------------------------------- */
-  brideName: "Fathimath Thameema",
+  brideName: "Fathimath Thameema Wafiyya",
   groomName: "Mohammed Najeeb",
-  displayName: "Fathimath Thameema & Mohammed Najeeb",
+  displayName: "Fathimath Thameema Wafiyya & Mohammed Najeeb",
 
   /* ---- NIKAH CEREMONY ----------------------------------------- */
   wedding: {
@@ -70,8 +70,8 @@ const weddingConfig = {
 
   /* ---- META / SEO --------------------------------------------- */
   meta: {
-    title: "Fathimath Thameema & Mohammed Najeeb — Wedding Invitation",
-    description: "Mr. Zainudeen Kolikkadavu & Mrs. Ayshat Thahira cordially invite you to the wedding ceremony of their daughter Fathimath Thameema & Mohammed Najeeb on Wednesday, 23 December 2026 in Kasaragod.",
+    title: "Fathimath Thameema Wafiyya & Mohammed Najeeb — Wedding Invitation",
+    description: "Mr. Zainudeen Kolikkadavu & Mrs. Ayshat Thahira cordially invite you to the wedding ceremony of their daughter Fathimath Thameema Wafiyya & Mohammed Najeeb on Wednesday, 23 December 2026 in Kasaragod.",
     themeColor: "#2C0712",
     ogImage: "assets/images/og-image.jpg",
   },
@@ -80,7 +80,7 @@ const weddingConfig = {
   invitationMessage:
   "With hearts full of gratitude to Allah, Mr. Zainudeen Kolikkadavu & Mrs. Ayshat Thahira " +
     "of Kolikkadavu House, Panalam, Kasaragod cordially invite you to the auspicious occasion " +
-    "of the wedding ceremony of our daughter Fathimath Thameema with Mohammed Najeeb. " +
+    "of the wedding ceremony of our daughter Fathimath Thameema Wafiyya with Mohammed Najeeb. " +
     "We delightedly seek your esteemed presence and heartfelt duas to grace the occasion.",
 
   /* ---- CLOSING DUA ------------------------------------------ */
